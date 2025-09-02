@@ -11,6 +11,8 @@ import Loading from "./components/Loading";
 import MovieDetail from "./components/MovieDetail";
 import TvDetail from "./components/TvDetail";
 import Person from "./pages/Person";
+import Login from "./pages/Login";
+import Favorites from "./pages/Favorites";
 
 function App() {
   return (
@@ -18,13 +20,15 @@ function App() {
       <Route path="/" element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/movie/:id" element={<MovieDetail />} />
-        <Route path="/movies" element={<Movies />} /> 
+        <Route path="/movies" element={<Movies />} />
         <Route path="/tv" element={<TvShows />} />
         <Route path="/people" element={<People />} />
+        <Route path="/favorites" element={<Favorites />} />
+        <Route path="/login" element={<Login />} />
         <Route path="/tv/:id" element={<TvDetail />} />
         <Route path="/person/:id" element={<Person />} />
         <Route path="/search/movie" element={<Search />} />
-        <Route path="/loading" element={<Loading />}/>
+        <Route path="/loading" element={<Loading />} />
 
       </Route>
     </Routes>
@@ -33,7 +37,7 @@ function App() {
 function MainLayout() {
   return (
     <>
-      <MyNav /> 
+      <MyNav />
       <Outlet />
       <MyFooter />
     </>

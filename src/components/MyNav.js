@@ -67,6 +67,9 @@ export default function MyNav() {
             <li>
               <MyNavLink page="People" to="/people"  isNavBarOpen={isNavBarOpen} setNavBarOpen={setNavBarOpen} />
             </li>
+            <li>
+              <MyNavLink page="Login" to="/login"  isNavBarOpen={isNavBarOpen} setNavBarOpen={setNavBarOpen} />
+            </li>
           </ul>
         </div>
         <MovieSearch />
